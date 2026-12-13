@@ -11,7 +11,7 @@ from mission_control.tles import SatelliteNotFound, TLEUnavailable, load_satelli
 
 MAX_DAYS = 10
 MAX_FORECAST_TIMES = 12
-MAX_PASSES_RETURNED = 12  # keeps tool output small for free-tier token limits
+MAX_PASSES_RETURNED = 12  
 
 
 def geocode_place(place: str) -> dict:

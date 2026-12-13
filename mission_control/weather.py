@@ -14,7 +14,7 @@ class PlaceNotFound(Exception):
 
 
 def geocode(place: str) -> dict:
-    # The geocoder matches on the place name only, so drop anything after a comma ("Delhi, India" -> "Delhi").
+   
     name = place.split(",")[0].strip()
     resp = requests.get(
         GEOCODE_URL,
